@@ -46,6 +46,17 @@ The setup simulates a real HPC cluster and allows testing of job scheduling, que
 - Parallel task execution across compute nodes  
 
 ---
+## Docker Images
+
+The following Docker images were created and published to Docker Hub for building the Slurm-based HPC cluster:
+
+- sakshisrushti11/controller → Slurm controller node   
+- sakshisrushti11/compute → Compute node image  
+
+These images simulate a multi-node HPC environment where the controller manages job scheduling and compute nodes execute workloads.
+
+Each container is manually configured to participate in the Slurm cluster, enabling testing of job submission, queue management, and parallel execution.
+
 
 ## Slurm Commands Used
 
@@ -58,14 +69,5 @@ scancel  # Cancel jobs
 
 ---
 
-## Docker Images
 
-The following Docker images were created and published to Docker Hub for building the Slurm-based HPC cluster:
-
-- sakshisrushti11/controller → Slurm controller node
-- sakshisrushti11/compute → Compute node image  
-
-These images simulate a multi-node HPC environment where the controller manages job scheduling and compute nodes execute workloads.
-
-Each container is manually configured to participate in the Slurm cluster, enabling testing of job submission, queue management, and parallel execution.
 
