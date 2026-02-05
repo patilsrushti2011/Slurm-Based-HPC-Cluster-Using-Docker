@@ -56,6 +56,8 @@ squeue   # View job queue
 sinfo    # View node status
 scancel  # Cancel jobs
 
+---
+
 ## Docker Images
 
 The following Docker images were created and published to Docker Hub for building the Slurm-based HPC cluster:
